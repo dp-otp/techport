@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/app/generated/prisma
+
+# database
+*.db
+*.db-journal
+prisma/*.db
+prisma/*.db-journal
+
+# uploads
+/uploads/
+
+# Root-level source images (copied to public/images/)
+*.JPG
+*.jpg.avif
+2026-*.jpg
+2BBE*.png
+3444*.png
+DC37*.png
+global-trade*.jpeg
+istockphoto*.jpg
+"2026-04-01 (1).jpg"

@@ -1,0 +1,112 @@
+:root {
+  /* === BACKGROUNDS (light premium base — 65%) === */
+  --bg-base:    #ECF0F2;
+  --bg-surface: #E4E9EC;
+  --bg-panel:   #F7FAFC;
+  --bg-overlay: #FFFFFF;
+
+  /* === DARK SECTION PALETTE (35%) === */
+  --bg-dark:         #070E0F;
+  --bg-dark-surface: #0C1718;
+  --bg-dark-panel:   #111F21;
+  --bg-dark-overlay: #17282B;
+
+  /* === TEXT (light context — dark text on light bg) === */
+  --text-primary:   #0C1718;
+  --text-secondary: #2D4A50;
+  --text-muted:     #6B8A90;
+  --text-inverse:   #ECF0F2;
+
+  /* === ACCENT: CHAMPAGNE GOLD === */
+  --accent-gold:         #B8923A;
+  --accent-gold-bright:  #D4A84B;
+  --accent-gold-muted:   rgba(184,146,58,0.12);
+  --accent-gold-glow:    rgba(184,146,58,0.20);
+
+  /* === ACCENT: LUMINOUS TEAL === */
+  --accent-teal:         #1F8A8E;
+  --accent-teal-bright:  #2EAAAE;
+  --accent-teal-muted:   rgba(31,138,142,0.10);
+  --accent-teal-glow:    rgba(31,138,142,0.16);
+
+  /* === ACCENT: PLATINUM === */
+  --accent-platinum:       #8A9EA4;
+  --accent-platinum-muted: rgba(138,158,164,0.12);
+
+  /* === NEON: ELECTRIC AQUA (deepened for light-bg legibility) === */
+  --neon:       #00C8AE;
+  --neon-dim:   #009E8A;
+  --neon-ultra: #4DFFE8;
+  --neon-glow-sm:  0 0 8px rgba(0,200,174,0.40), 0 0 20px rgba(0,200,174,0.18);
+  --neon-glow-md:  0 0 12px rgba(0,200,174,0.50), 0 0 40px rgba(0,200,174,0.22);
+  --neon-glow-lg:  0 0 20px rgba(0,200,174,0.60), 0 0 60px rgba(0,200,174,0.28);
+  --neon-text-shadow: 0 0 10px rgba(0,200,174,0.70), 0 0 30px rgba(0,200,174,0.35);
+
+  /* === DARK GLASS VARIANTS === */
+  --glass-bg:           rgba(18,32,34,0.72);
+  --glass-border:       rgba(236,240,242,0.10);
+  --glass-teal-bg:      rgba(14,38,40,0.68);
+  --glass-teal-border:  rgba(58,172,176,0.20);
+  --glass-gold-bg:      rgba(20,16,10,0.70);
+  --glass-gold-border:  rgba(201,169,110,0.22);
+  --glass-frost-bg:     rgba(28,44,46,0.60);
+  --glass-frost-border: rgba(196,205,208,0.14);
+
+  /* === LIGHT GLASS === */
+  --glass-teal-light-bg:     rgba(31,138,142,0.07);
+  --glass-teal-light-border: rgba(31,138,142,0.28);
+  --glass-gold-light-bg:     rgba(184,146,58,0.07);
+  --glass-gold-light-border: rgba(184,146,58,0.26);
+
+  /* === BORDERS (light context) === */
+  --border-subtle:  rgba(12,23,24,0.07);
+  --border-default: rgba(12,23,24,0.12);
+  --border-strong:  rgba(31,138,142,0.32);
+  --border-gold:    rgba(184,146,58,0.28);
+  --border-neon:    rgba(0,200,174,0.30);
+
+  /* === SHADOWS (light context) === */
+  --shadow-glass:    0 4px 24px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-card:     0 2px 12px rgba(12,23,24,0.08), 0 1px 3px rgba(12,23,24,0.05);
+  --shadow-elevated: 0 12px 48px rgba(12,23,24,0.12), 0 4px 16px rgba(12,23,24,0.07);
+
+  /* === GRADIENTS === */
+  --gradient-gold: linear-gradient(135deg, #B8923A 0%, #D4A84B 40%, #B8923A 100%);
+  --gradient-teal: linear-gradient(135deg, #1F8A8E 0%, #2EAAAE 100%);
+  --gradient-neon: linear-gradient(135deg, #00C8AE 0%, #2EAAAE 100%);
+  --gradient-hero:
+    radial-gradient(ellipse 70% 50% at 15% 85%, rgba(58,172,176,0.22) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 60% at 85% 15%, rgba(201,169,110,0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 80% 30% at 50% 0%,  rgba(196,205,208,0.08) 0%, transparent 70%),
+    #070E0F;
+
+  /* === SPACING === */
+  --space-1: 4px;  --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px; --space-6: 24px;  --space-8: 32px;
+  --space-10: 40px; --space-12: 48px; --space-16: 64px;
+  --space-20: 80px; --space-24: 96px; --space-32: 128px;
+
+  /* === RADIUS === */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  24px;
+  --radius-full: 9999px;
+
+  /* === Z-INDEX === */
+  --z-base: 0; --z-raised: 10; --z-overlay: 20;
+  --z-sticky: 30; --z-modal: 40; --z-toast: 50;
+
+  /* === TYPE SCALE === */
+  --text-xs: 0.75rem;   --text-sm: 0.875rem;  --text-base: 1rem;
+  --text-lg: 1.125rem;  --text-xl: 1.25rem;   --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem; --text-4xl: 2.25rem;  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;  --text-7xl: 4.5rem;   --text-display: 6rem;
+
+  /* === FONTS === */
+  --font-display:  'Inter', system-ui, sans-serif;
+  --font-sans:     'Geist', system-ui, sans-serif;
+  --font-mono:     'JetBrains Mono', 'Courier New', monospace;
+  --font-wordmark: 'Orbitron', sans-serif;
+}
